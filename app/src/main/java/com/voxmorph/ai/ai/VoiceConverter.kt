@@ -111,7 +111,7 @@ class VoiceConverter(private val context: Context) {
         val env = ortEnv ?: OrtEnvironment.getEnvironment().also { ortEnv = it }
 
         // First try Snapdragon NNAPI hardware acceleration (FP16 enabled for Adreno/Hexagon throughput).
-        var session: OrtSession? = null
+        var session: OrtSession?
         var providerName = "NNAPI (Snapdragon DSP/GPU)"
         try {
             val nnapiOpts = OrtSession.SessionOptions().apply {

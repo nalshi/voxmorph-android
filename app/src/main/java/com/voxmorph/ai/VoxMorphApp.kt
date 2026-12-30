@@ -60,19 +60,21 @@ class VoxMorphApp : Application() {
         shizukuRouter = ShizukuAudioRouter(this)
 
         appScope.launch {
-            val saved = settingsStore.settingsFlow.first()
-            val preset = VoicePreset.fromId(saved.presetId)
-            val restored = AudioParameters(
-                pitchSemitones = saved.pitchSemitones,
-                formantSmoothness = saved.formantSmoothness,
-                noiseSuppression = saved.noiseSuppression,
-                micGainDb = saved.micGainDb,
-                wetMix = saved.wetMix
-            )
-            _activePreset.value = preset
-            _params.value = restored
-            _monitorEnabled.value = saved.monitorEnabled
-            voiceConverter.updateParameters(restored)
+            runCatching {
+                val saved = settingsStore.settingsFlow.first()
+                val preset = VoicePreset.fromId(saved.presetId)
+                val restored = AudioParameters(
+                    pitchSemitones = saved.pitchSemitones,
+                    formantSmoothness = saved.formantSmoothness,
+                    noiseSuppression = saved.noiseSuppression,
+                    micGainDb = saved.micGainDb,
+                    wetMix = saved.wetMix
+                )
+                _activePreset.value = preset
+                _params.value = restored
+                _monitorEnabled.value = saved.monitorEnabled
+                voiceConverter.updateParameters(restored)
+            }
         }
     }
 

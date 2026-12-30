@@ -53,7 +53,9 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             VoxMorphTheme {
-                val state by viewModel.uiState.collectAsStateWithLifecycle()
+                val state by viewModel.uiState.collectAsStateWithLifecycle(
+                    lifecycleOwner = this@MainActivity
+                )
 
                 MainScreen(
                     state = state,

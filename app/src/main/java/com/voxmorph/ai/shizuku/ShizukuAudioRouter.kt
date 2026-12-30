@@ -155,10 +155,20 @@ class ShizukuAudioRouter(private val context: Context) {
 
     fun initialize() {
         if (!listenersRegistered) {
-            Shizuku.addBinderReceivedListenerSticky(binderReceivedListener)
-            Shizuku.addBinderDeadListener(binderDeadListener)
-            Shizuku.addRequestPermissionResultListener(permissionResultListener)
-            listenersRegistered = true
+            runCatching {
+                Shizuku.addBinderReceivedListenerSticky(binderReceivedListener)
+                Shizuku.addBinderDeadListener(binderDeadListener)
+                Shizuku.addRequestPermissionResultListener(permissionResultListener)
+                listenersRegistered = true
+            }.onFailure { err ->
+                Log.w(TAG, "Shizuku listener registration failed: ${err.message}")
+                _state.update {
+                    it.copy(
+                        shizukuStatus = ShizukuStatus.ERROR,
+                        diagnosticLog = "Shizuku init warning: ${err.message}"
+                    )
+                }
+            }
         }
         refreshStatus()
     }

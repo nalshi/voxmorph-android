@@ -4,7 +4,7 @@ Studio-quality, ultra-low latency real-time voice conversion app built with **Ko
 
 ## Download Ready APK
 
-- **[VoxMorphAI-v1.0.0-arm64.apk](https://github.com/nalshi/voxmorph-android/raw/main/releases/VoxMorphAI-v1.0.0-arm64.apk)** (`7.5 MB`, `arm64-v8a`, Android 8.0–14+, signed with APK Signature Scheme v2)
+- **[VoxMorphAI-v1.0.1-arm64.apk](https://github.com/nalshi/voxmorph-android/raw/main/releases/VoxMorphAI-v1.0.1-arm64.apk)** (`7.5 MB`, `arm64-v8a`, Android 8.0–14+, signed with APK Signature Scheme v2)
 
 ---
 
