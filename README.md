@@ -2,6 +2,10 @@
 
 Studio-quality, ultra-low latency real-time voice conversion app built with **Kotlin**, **Jetpack Compose**, **C++ NDK / Oboe (`AAudio`)**, **ONNX Runtime Mobile (NNAPI)**, and **Shizuku**, tuned for **Motorola Edge 30 Pro (Snapdragon 8 Gen 1, Adreno 730, Android 13/14 MyUX)**.
 
+## Download Ready APK
+
+- **[VoxMorphAI-v1.0.0-arm64.apk](https://github.com/nalshi/voxmorph-android/raw/main/releases/VoxMorphAI-v1.0.0-arm64.apk)** (`7.5 MB`, `arm64-v8a`, Android 8.0–14+, signed with APK Signature Scheme v2)
+
 ---
 
 ## Architecture
