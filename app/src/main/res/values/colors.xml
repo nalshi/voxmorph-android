@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#0B0D14</color>
+    <color name="surface_slate">#141824</color>
+    <color name="accent_violet">#A855F7</color>
+    <color name="accent_pink">#EC4899</color>
+    <color name="accent_cyan">#22D3EE</color>
+</resources>

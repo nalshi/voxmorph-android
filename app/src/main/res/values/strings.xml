@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoxMorph AI</string>
+    <string name="notification_channel_name">Voice Conversion Engine</string>
+    <string name="notification_channel_desc">Keeps the ultra-low latency Oboe &amp; AI voice engine active during PUBG Mobile</string>
+    <string name="notification_title_active">VoxMorph AI Active</string>
+    <string name="notification_text_active">Real-time voice conversion running</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_toggle">Toggle FX</string>
+</resources>
